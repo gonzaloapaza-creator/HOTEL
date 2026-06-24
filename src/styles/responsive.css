@@ -1,0 +1,350 @@
+/* Responsive Design for Hotel Oasis Resort */
+
+/* ========================================
+   NAVBAR
+   ======================================== */
+@media (max-width: 1024px) {
+  .desktop-nav button {
+    padding: 0.5rem 0.6rem !important;
+    font-size: 0.8rem !important;
+  }
+  .desktop-nav button span {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .desktop-nav {
+    display: none !important;
+  }
+  .mobile-menu-buttons {
+    display: flex !important;
+  }
+  .notification {
+    right: 10px !important;
+    left: 10px !important;
+    top: 90px !important;
+    font-size: 0.9rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .mobile-menu-buttons button {
+    padding: 0.4rem !important;
+  }
+}
+
+/* ========================================
+   SECTION PADDING & TITLES (global)
+   ======================================== */
+@media (max-width: 768px) {
+  html,
+  body,
+  #root {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  * {
+    max-width: 100%;
+  }
+
+  .services-section,
+  .events-section,
+  .gallery-section,
+  #rooms,
+  #availability,
+  #contact,
+  #about {
+    padding: 2.5rem 1rem !important;
+  }
+
+  .section-title {
+    font-size: 1.8rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-section,
+  .events-section,
+  .gallery-section,
+  #rooms,
+  #availability,
+  #contact,
+  #about {
+    padding: 2rem 0.75rem !important;
+  }
+
+  .section-title {
+    font-size: 1.5rem !important;
+  }
+}
+
+/* ========================================
+   GALLERY — Horizontal Carousel
+   ======================================== */
+@media (max-width: 768px) {
+  .gallery-section button[style*="left: -0.5rem"],
+  .gallery-section button[style*="right: -0.5rem"],
+  .events-section button[style*="left: -1rem"],
+  .events-section button[style*="right: -1rem"] {
+    display: none !important;
+  }
+
+  .gallery-card {
+    flex: 0 0 220px !important;
+    height: 170px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-card {
+    flex: 0 0 180px !important;
+    height: 150px !important;
+  }
+}
+
+/* Gallery Lightbox */
+@media (max-width: 768px) {
+  .gallery-lightbox {
+    max-width: 95% !important;
+  }
+  .lightbox-prev {
+    left: 0.5rem !important;
+  }
+  .lightbox-next {
+    right: 0.5rem !important;
+  }
+  .lightbox-nav {
+    width: 2.2rem !important;
+    height: 2.2rem !important;
+    font-size: 1.2rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .lightbox-prev {
+    left: 0.25rem !important;
+  }
+  .lightbox-next {
+    right: 0.25rem !important;
+  }
+  .lightbox-nav {
+    width: 2rem !important;
+    height: 2rem !important;
+    font-size: 1rem !important;
+    background-color: rgba(255,255,255,0.3) !important;
+  }
+}
+
+/* ========================================
+   SERVICES — Horizontal Carousel
+   ======================================== */
+@media (max-width: 768px) {
+  #services > div:first-child {
+    padding: 0 1rem !important;
+  }
+
+  #services div[style*="overflow-x: auto"],
+  #services div[style*="overflowX: auto"] {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  #services > div:first-child {
+    padding: 0 0.5rem !important;
+  }
+}
+
+/* ========================================
+   EVENTS — Horizontal Carousel
+   ======================================== */
+@media (max-width: 768px) {
+  .events-section div[style*="overflow-x: auto"],
+  .events-section div[style*="overflowX: auto"] {
+    padding-left: 0.25rem !important;
+    padding-right: 0.25rem !important;
+  }
+
+  .event-card {
+    flex: 0 0 260px !important;
+  }
+  .event-card h3 {
+    font-size: 1.1rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .event-card {
+    flex: 0 0 240px !important;
+  }
+}
+
+/* ========================================
+   ALL MODALS — responsive sizing
+   ======================================== */
+@media (max-width: 768px) {
+  .service-detail-modal,
+  .service-booking-modal,
+  .event-detail-modal,
+  .event-booking-modal,
+  .modal-content {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    border-radius: 1rem !important;
+    padding: 1.25rem !important;
+  }
+  .service-detail-modal h3,
+  .service-booking-modal h3,
+  .event-detail-modal h3,
+  .event-booking-modal h3 {
+    font-size: 1.4rem !important;
+  }
+
+  .service-detail-modal > div,
+  .service-booking-modal > div,
+  .event-detail-modal > div,
+  .event-booking-modal > div {
+    min-width: 0 !important;
+  }
+
+  .service-detail-modal div[style*="justify-content: flex-end"],
+  .service-booking-modal div[style*="justify-content: flex-end"],
+  .event-detail-modal div[style*="justify-content: flex-end"],
+  .event-booking-modal div[style*="justify-content: flex-end"] {
+    flex-direction: column !important;
+  }
+
+  .service-detail-modal div[style*="justify-content: flex-end"] button,
+  .service-booking-modal div[style*="justify-content: flex-end"] button,
+  .event-detail-modal div[style*="justify-content: flex-end"] button,
+  .event-booking-modal div[style*="justify-content: flex-end"] button {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-detail-modal,
+  .service-booking-modal,
+  .event-detail-modal,
+  .event-booking-modal,
+  .modal-content {
+    padding: 1rem !important;
+    border-radius: 0.75rem !important;
+  }
+  .service-detail-modal h3,
+  .service-booking-modal h3,
+  .event-detail-modal h3,
+  .event-booking-modal h3 {
+    font-size: 1.2rem !important;
+  }
+}
+
+/* ========================================
+   FORM ROWS — stack on mobile
+   ======================================== */
+@media (max-width: 640px) {
+  .form-row {
+    grid-template-columns: 1fr !important;
+  }
+
+  .form-row-3 {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .form-row input,
+  .form-row select,
+  .form-row textarea,
+  .form-row-3 input,
+  .form-row-3 select {
+    font-size: 16px !important; /* Prevents iOS zoom */
+  }
+
+  .form-row button,
+  .form-row-3 button {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .form-row-3 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ========================================
+   CONTACT SECTION
+   ======================================== */
+@media (max-width: 768px) {
+  #contact > div > div:nth-child(2) {
+    gap: 1.5rem !important;
+  }
+
+  #contact h3 {
+    align-items: flex-start !important;
+  }
+}
+
+/* ========================================
+   ROOM AVAILABILITY
+   ======================================== */
+@media (max-width: 768px) {
+  #availability > div > div:nth-child(2) {
+    flex-direction: column !important;
+  }
+
+  #availability div[style*="grid-template-columns"] {
+    min-width: 0 !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-detail-modal,
+  .service-booking-modal,
+  .event-detail-modal,
+  .event-booking-modal {
+    max-height: 92vh !important;
+  }
+
+  .service-detail-modal button,
+  .service-booking-modal button,
+  .event-detail-modal button,
+  .event-booking-modal button {
+    min-height: 44px !important;
+  }
+
+  .notification {
+    padding: 0.75rem 1rem !important;
+  }
+}
+
+/* ========================================
+   DARK MODE — Mobile adjustments
+   ======================================== */
+@media (max-width: 768px) {
+  .dark .mobile-menu {
+    background-color: #1a1a1a !important;
+  }
+  .dark .mobile-menu button {
+    color: #ffffff !important;
+  }
+}
+
+/* ========================================
+   PRINT STYLES
+   ======================================== */
+@media print {
+  .desktop-nav,
+  .mobile-menu-buttons,
+  .notification {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+}
